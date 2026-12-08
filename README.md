@@ -1,7 +1,7 @@
 # Intelligent Loan Eligibility and Credit Risk Prediction System
 
 A machine learning app that predicts whether a loan application is likely to be approved.
-
+**Live app:** https://loan-eligibility-prediction-napp3qrtkzfbco7pghqdqku.streamlit.app/
 ## Project structure
 | Path | Purpose |
 |---|---|
@@ -19,7 +19,7 @@ A machine learning app that predicts whether a loan application is likely to be 
 Use Python 3.12.
 
 ## Dataset
-614 applications, 13 columns; target `Loan_Status` (422 approved, 192 rejected). Source: _add the link where you got it_.
+614 applications, 13 columns; target `Loan_Status` (422 approved, 192 rejected). Source: Provided by the course instructor.
 
 ## Method
 1. **Cleaning:** checked duplicates (none). Missing values are filled (median for numbers, most frequent for categories) instead of dropping rows.
